@@ -1,0 +1,27 @@
+# Archivos de configuración sensibles
+*.env
+.env*
+
+# Dependencias
+node_modules/
+venv/
+__pycache__/
+
+# Archivos de compilación y build
+dist/
+build/
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de IDE
+.vscode/
+.idea/
+
+# Otros temporales
+*.pid
+*.seed
+*.bak
+*.tmp
